@@ -22,7 +22,7 @@ Portfolio site for **Bert Moss / The Untitled Project** — NYC (Brooklyn) video
 | `media/` | Optional self-hosted loops/thumbnails |
 
 ## Release rules (important)
-1. **Cache-busting:** `index.html` loads `styles.css?v=N`, `content.js?v=N`, `app.js?v=N`, and the og-image with `?v=N`. **Bump N on every change** (current: **20**). Without this, Safari/iPhones keep old JS/CSS and features look broken.
+1. **Cache-busting:** `index.html` loads `styles.css?v=N`, `content.js?v=N`, `app.js?v=N`, and the og-image with `?v=N`. **Bump N on every change** (current: **21**). Without this, Safari/iPhones keep old JS/CSS and features look broken.
 2. Link-preview tags (`og:url`, `og:image`, `twitter:image`) must be absolute `https://theuntitledproject.com/...` URLs.
 3. After a change, check **desktop (1440px), laptop (1024px) and phone (390px)** — Bert mostly reviews on his iPhone in Safari. Playwright/Chromium is a good stand-in; mention that real Safari wasn't tested.
 4. Keep commits small with plain-English messages. GitHub Pages republishes in ~1–2 minutes.
@@ -30,9 +30,9 @@ Portfolio site for **Bert Moss / The Untitled Project** — NYC (Brooklyn) video
 ## Design system (matches Bert's 2026 resume)
 - Colours: ink `#1e1b18`, paper `#faf8f3`, orange `#ef7d1e`, tint `#fdf0dd`; small orange text on light backgrounds uses `#b4570a` for contrast.
 - Fonts: **Archivo** (variable width, heavy, uppercase display) + **Space Mono** (labels), from Google Fonts.
-- Section order: Hero (dark) → client marquee (orange band, slanted) → Selected Work (cream) → AI Lab (dark) → About (cream) → Contact (orange) → footer.
+- Section order (AI-first since v21): Hero (dark) → client marquee (orange band, slanted) → AI Lab (dark) → Selected Work (cream, rounded top) → About (cream, thin rule on top) → Contact (orange) → footer.
 - **Hero:** outlined "BERT MOSS" at top; below it orange cycling words from `SITE.cycle` — currently Video editing / Motion graphics / AI generation / VFX / Directing / Production management. **No full stops.** Size is `.56em` of the hero title; the block reserves two lines and aligns words to the top so the page doesn't jump. Long single words auto-shrink to fit. Demo reel plays muted in the background (Vimeo background mode); on phones it's a 16:9 band just under the menu bar.
-- **Nav:** Home, Work, AI (pill), About, Clients, Contact. Text colour flips dark/light depending on the section behind it (`.on-light`). "Clients" scrolls the marquee to screen centre; Home/logo scroll to top. On phones (≤640px) a **Menu** button opens a full-screen orange overlay.
+- **Nav:** Home, AI (pill), Work, About, Clients, Contact. Text colour flips dark/light depending on the section behind it (`.on-light`). "Clients" scrolls the marquee to screen centre; Home/logo scroll to top. On phones (≤640px) a **Menu** button opens a full-screen orange overlay.
 - Contact title "LET'S MAKE SOMETHING" is sized to never crop (`clamp(40px, 8.5vw, 150px)`).
 - About: bio (2 paragraphs from the resume), Craft chips, Software chips. No stats row (Bert removed it; `SITE.stats` is empty).
 
@@ -44,10 +44,10 @@ Portfolio site for **Bert Moss / The Untitled Project** — NYC (Brooklyn) video
 
 ## AI section rules
 - Every item in `AI_PROJECTS` is automatically labelled **AI-generated** (card + player). Keep that.
-- **Don't display per-piece tools** — Bert prefers to discuss them in person. Leave `tools: []`. The general toolkit row in the section intro stays.
+- **Don't display per-piece tools or model names** — not in `tools`, and not in blurbs either (Bert: other vendors don't name their models, so he won't). Leave `tools: []`. The general toolkit row in the section intro stays as-is (Bert likes hinting at the models in general, just not saying which was used where).
 - Before adding an AI piece, ask Bert which models were used and remind him to check that model's licence allows public, worldwide display (some licences restrict territories or require an AI label).
 - Spec work using a real brand gets a disclaimer in the blurb, e.g. "Spec spot … Not commissioned or endorsed by <brand>."
-- Current pieces: "Gridlock" (BMW spec, LTX 2.5), "Your Thing" (Pfizer spec) and "Mr Bowlingball Head" (Personal).
+- Current pieces: "Bones Don't Lie" (Prolia spec), "Gridlock" (BMW spec), "Your Thing" (Pfizer spec) and "Mr Bowlingball Head" (Personal).
 
 ## Working with Bert
 - Freelance editor, not a developer: give plain-English summaries, short and practical. Explain *where to click* for anything he has to do himself (GitHub, Namecheap, Bunny).

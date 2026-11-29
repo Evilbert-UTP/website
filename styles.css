@@ -493,3 +493,11 @@ button { font: inherit; color: inherit; }
     top: 0; left: 0; width: 100%; height: 100%; transform: none;
   }
 }
+
+/* ---------- AI-first order: AI Lab (dark) → Work (cream) → About (cream) ---------- */
+.work { border-radius: 28px 28px 0 0; }
+.about { border-radius: 0; position: relative; }
+.about::before { /* thin rule between Work and About, inside the page margins */
+  content: ""; position: absolute; top: 0; left: var(--gutter); right: var(--gutter);
+  border-top: 2px solid var(--ink); opacity: .12;
+}

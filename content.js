@@ -85,12 +85,20 @@ window.AI = {
 */
 window.AI_PROJECTS = [
   {
+    title: "Bones Don't Lie",
+    client: "Prolia (spec)",
+    bunny: "774281/e566bfd1-bca4-4fb6-be61-ef68eb984e06",
+    thumb: "thumbnail_51084e49.jpg",
+    tools: [],
+    blurb: "The second pharma test spot from Untitled Project Productions, made with generative AI. Spec only. Not commissioned or endorsed by Prolia."
+  },
+  {
     title: "Gridlock",
     client: "BMW (spec)",
     bunny: "774281/560099c4-f918-4416-9748-e0ced894ee09",
     thumb: "thumbnail_9fbf5660.jpg",
     tools: [],
-    blurb: "Spec spot made with generative AI using model LTX 2.5. Not commissioned or endorsed by BMW."
+    blurb: "Spec spot made with generative AI. Not commissioned or endorsed by BMW."
   },
   {
     title: "Your Thing",
