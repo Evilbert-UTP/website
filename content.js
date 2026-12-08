@@ -137,6 +137,7 @@ window.PROJECTS = [
     title: "Strike Anywhere",
     client: "Square × Area15",
     bunny: "774281/e4ff9252-64c9-4894-9f70-0b3e51973acf",
+    thumb: "thumbnail_f3567ee6.jpg",                         // custom Bunny thumbnail (new name each time you change it)
     tags: ["Corporate"],
     blurb: "Promotional video for Square payments and Area15, in collaboration with The Gig Media."
   },
