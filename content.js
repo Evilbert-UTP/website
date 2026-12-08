@@ -101,8 +101,7 @@ window.AI_PROJECTS = [
   {
     title: "Gridlock",
     client: "BMW (spec)",
-    bunny: "774281/560099c4-f918-4416-9748-e0ced894ee09",
-    thumb: "thumbnail_9fbf5660.jpg",
+    bunny: "774281/25f4ef27-c733-4660-920e-d24c4848f087",
     tools: [],
     blurb: "Spec spot made with generative AI. Not commissioned or endorsed by BMW."
   },

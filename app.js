@@ -175,6 +175,11 @@
     var p = li._p, img = li.querySelector("img");
     img.addEventListener("load", function () { img.classList.add("loaded"); });
     var bp = bunnyParts(p);
+    /* Bunny: if the thumbnail file is missing (custom thumbnails get new names), fall back to the animated preview */
+    if (bp && (p.bunnyCdn || S.bunnyCdn)) img.addEventListener("error", function onErr() {
+      img.removeEventListener("error", onErr);
+      img.src = bunnyCdn(p) + "/" + bp.id + "/preview.webp";
+    });
     if (p.thumb) { /* a bare Bunny filename like "thumbnail_79ec2282.jpg" is resolved against the video's folder */
       img.src = (bp && p.thumb.indexOf("/") < 0 && (p.bunnyCdn || S.bunnyCdn)) ? bunnyCdn(p) + "/" + bp.id + "/" + p.thumb : p.thumb;
       return;
