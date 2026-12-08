@@ -56,7 +56,7 @@ window.SITE = {
     "Video Editing", "Motion Graphics", "Animation", "Directing",
     "Post-Production Management", "Generative AI"
   ],
-  software: ["After Effects", "Premiere Pro", "Photoshop", "Illustrator", "ComfyUI", "Flux", "Claude"],
+  software: ["After Effects", "Premiere Pro", "Photoshop", "Illustrator", "ComfyUI", "Claude"],
   // Scrolling client band (same list as the resume). Leave empty [] to build it from PROJECTS.
   clients: ["Apple", "Google", "Meta", "Marvel", "Netflix", "IBM", "Citibank", "Goldman Sachs",
             "Wayfair", "McDonald's", "Ford", "Bloomberg", "Red Bull", "DC Comics", "Walmart", "Skyrizi"],
