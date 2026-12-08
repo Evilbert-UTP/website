@@ -38,6 +38,7 @@ window.SITE = {
   // bunny = the two parts after /play/ in the Bunny link. Leave heroBunny "" to go back to the demo reel.
   heroBunny: "774281/fb23e633-3a31-4fe3-9eeb-aced5e86e6bf",
   heroTitle: "The Insider",
+  heroAI: true,                      // true = shows the AI-generated label in the player
   reelVimeo: "601184648",
   reelTitle: "Demo Reel 2026",
   reelLoop: "",                      // optional: "media/reel-loop.mp4"
