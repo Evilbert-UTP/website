@@ -81,9 +81,13 @@
     v.muted = true;
     return v;
   }
-  if (!reduced && !saveData && (S.reelLoop || S.reelVimeo)) {
-    var hv = $("heroVideo"), node = S.reelLoop ? mp4Bg(S.reelLoop) : vimeoBg(S.reelVimeo);
-    node.addEventListener(S.reelLoop ? "playing" : "load", function () { setTimeout(function () { hv.classList.add("on"); }, 600); });
+  /* hero film from Bunny (heroBunny) replaces the demo reel at the top; MP4 file from the Bunny CDN, smaller on phones */
+  var heroB = S.heroBunny ? bunnyParts({ bunny: S.heroBunny }) : null;
+  var heroSrc = heroB && S.bunnyCdn ? bunnyCdn({}) + "/" + heroB.id + "/" + (window.matchMedia("(max-width: 640px)").matches ? "play_480p.mp4" : "play_720p.mp4") : "";
+  var heroMp4 = heroSrc || S.reelLoop;
+  if (!reduced && !saveData && (heroMp4 || S.reelVimeo)) {
+    var hv = $("heroVideo"), node = heroMp4 ? mp4Bg(heroMp4) : vimeoBg(S.reelVimeo);
+    node.addEventListener(heroMp4 ? "playing" : "load", function () { setTimeout(function () { hv.classList.add("on"); }, 600); });
     hv.appendChild(node);
     hv.parentNode.classList.add("has-video");
   }
@@ -322,7 +326,12 @@
     if (e.key === "Escape") closeLightbox();
     if (e.key === "Tab") { e.preventDefault(); $("lbClose").focus(); }
   });
+  if (heroB) {
+    $("playReelLabel").innerHTML = 'Play <small>' + esc(S.heroTitle || "film") + "</small>";
+    $("playReel").setAttribute("aria-label", "Play " + (S.heroTitle || "film"));
+  }
   $("playReel").addEventListener("click", function (e) {
-    openLightbox({ title: S.reelTitle || "Demo Reel", client: S.person || S.name, vimeo: S.reelVimeo, blurb: (S.roles || []).join(" · ") }, e.currentTarget);
+    if (heroB) openLightbox({ title: S.heroTitle || "", client: S.person || S.name, bunny: S.heroBunny, blurb: "" }, e.currentTarget);
+    else openLightbox({ title: S.reelTitle || "Demo Reel", client: S.person || S.name, vimeo: S.reelVimeo, blurb: (S.roles || []).join(" · ") }, e.currentTarget);
   });
 })();

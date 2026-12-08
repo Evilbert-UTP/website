@@ -22,7 +22,7 @@ Portfolio site for **Bert Moss / The Untitled Project** — NYC (Brooklyn) video
 | `media/` | Optional self-hosted loops/thumbnails |
 
 ## Release rules (important)
-1. **Cache-busting:** `index.html` loads `styles.css?v=N`, `content.js?v=N`, `app.js?v=N`, and the og-image with `?v=N`. **Bump N on every change** (current: **21**). Without this, Safari/iPhones keep old JS/CSS and features look broken.
+1. **Cache-busting:** `index.html` loads `styles.css?v=N`, `content.js?v=N`, `app.js?v=N`, and the og-image with `?v=N`. **Bump N on every change** (current: **22**). Without this, Safari/iPhones keep old JS/CSS and features look broken.
 2. Link-preview tags (`og:url`, `og:image`, `twitter:image`) must be absolute `https://theuntitledproject.com/...` URLs.
 3. After a change, check **desktop (1440px), laptop (1024px) and phone (390px)** — Bert mostly reviews on his iPhone in Safari. Playwright/Chromium is a good stand-in; mention that real Safari wasn't tested.
 4. Keep commits small with plain-English messages. GitHub Pages republishes in ~1–2 minutes.
@@ -31,7 +31,7 @@ Portfolio site for **Bert Moss / The Untitled Project** — NYC (Brooklyn) video
 - Colours: ink `#1e1b18`, paper `#faf8f3`, orange `#ef7d1e`, tint `#fdf0dd`; small orange text on light backgrounds uses `#b4570a` for contrast.
 - Fonts: **Archivo** (variable width, heavy, uppercase display) + **Space Mono** (labels), from Google Fonts.
 - Section order (AI-first since v21): Hero (dark) → client marquee (orange band, slanted) → AI Lab (dark) → Selected Work (cream, rounded top) → About (cream, thin rule on top) → Contact (orange) → footer.
-- **Hero:** outlined "BERT MOSS" at top; below it orange cycling words from `SITE.cycle` — currently Video editing / Motion graphics / AI generation / VFX / Directing / Production management. **No full stops.** Size is `.56em` of the hero title; the block reserves two lines and aligns words to the top so the page doesn't jump. Long single words auto-shrink to fit. Demo reel plays muted in the background (Vimeo background mode); on phones it's a 16:9 band just under the menu bar.
+- **Hero:** outlined "BERT MOSS" at top; below it orange cycling words from `SITE.cycle` — currently Video editing / Motion graphics / AI generation / VFX / Directing / Production management. **No full stops.** Size is `.56em` of the hero title; the block reserves two lines and aligns words to the top so the page doesn't jump. Long single words auto-shrink to fit. The hero film (`SITE.heroBunny`, currently "The Insider") plays muted in the background as an MP4 from the Bunny CDN (720p desktop, 480p phones), and the hero Play button opens it; leave `heroBunny` empty to fall back to the demo reel (Vimeo background mode). The demo reel is still the first card in Selected Work. On phones it's a 16:9 band just under the menu bar.
 - **Nav:** Home, AI (pill), Work, About, Clients, Contact. Text colour flips dark/light depending on the section behind it (`.on-light`). "Clients" scrolls the marquee to screen centre; Home/logo scroll to top. On phones (≤640px) a **Menu** button opens a full-screen orange overlay.
 - Contact title "LET'S MAKE SOMETHING" is sized to never crop (`clamp(40px, 8.5vw, 150px)`).
 - About: bio (2 paragraphs from the resume), Craft chips, Software chips. No stats row (Bert removed it; `SITE.stats` is empty).

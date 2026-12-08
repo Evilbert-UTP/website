@@ -34,6 +34,10 @@ window.SITE = {
   cycle: ["Video editing", "Motion graphics", "AI generation", "VFX", "Directing", "Production management"],
   // Bunny Stream video host (from a Bunny thumbnail URL). Used for thumbnails and hover previews.
   bunnyCdn: "vz-151c3d5c-1a7.b-cdn.net",
+  // Hero film: plays muted in the background at the top of the page, and the hero "Play" button opens it.
+  // bunny = the two parts after /play/ in the Bunny link. Leave heroBunny "" to go back to the demo reel.
+  heroBunny: "774281/fb23e633-3a31-4fe3-9eeb-aced5e86e6bf",
+  heroTitle: "The Insider",
   reelVimeo: "601184648",
   reelTitle: "Demo Reel 2026",
   reelLoop: "",                      // optional: "media/reel-loop.mp4"
@@ -65,8 +69,8 @@ window.SITE = {
    AI LAB SECTION
    --------------------------------------------------------------------- */
 window.AI = {
-  intro: "Comfortable building custom generation workflows in ComfyUI, with hands-on production experience across image and video AI generation tools. Built and maintained an automated, proprietary AI production pipeline from the ground up and successfully implemented production across test spots.",
-  tools: ["Claude", "ComfyUI", "Adobe Firefly", "LTX", "Minimax H3", "WAN Animate", "Flux", "Qwen"],
+  intro: "Custom generative workflows, built in ComfyUI and run through an automated, proprietary AI production pipeline designed and maintained in-house. Tested and refined across multiple AI spots, it takes image and video generation from first frame to broadcast-ready finish, with twenty years of editing and motion craft behind every cut.",
+  tools: ["Claude", "ComfyUI", "Adobe Firefly", "LTX", "Minimax H3", "WAN Animate", "Flux", "Qwen", "Seedance", "SeeDream"],
   approach: [
     { title: "Workflow, not hype", text: "A proprietary, automated production pipeline built from the ground up, so shots come back fast, consistent and art-directable." },
     { title: "Every shot logged", text: "A per-shot record of what's AI and what's human, so legal and the client always know what they're approving." },
