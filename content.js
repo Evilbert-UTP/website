@@ -56,7 +56,7 @@ window.SITE = {
     "Video Editing", "Motion Graphics", "Animation", "Directing",
     "Post-Production Management", "Generative AI"
   ],
-  software: ["After Effects", "Premiere Pro", "Photoshop", "Illustrator", "ComfyUI", "Claude"],
+  software: ["After Effects", "Premiere Pro", "Photoshop", "Illustrator", "ComfyUI", "Flux", "Claude"],
   // Scrolling client band (same list as the resume). Leave empty [] to build it from PROJECTS.
   clients: ["Apple", "Google", "Meta", "Marvel", "Netflix", "IBM", "Citibank", "Goldman Sachs",
             "Wayfair", "McDonald's", "Ford", "Bloomberg", "Red Bull", "DC Comics", "Walmart", "Skyrizi"],
@@ -72,7 +72,7 @@ window.SITE = {
    --------------------------------------------------------------------- */
 window.AI = {
   intro: "Custom generative workflows, built in ComfyUI and run through an automated, proprietary AI production pipeline designed and maintained in-house. Tested and refined across multiple AI spots, it takes image and video generation from first frame to broadcast-ready finish, with twenty years of editing and motion craft behind every cut.",
-  tools: ["Claude", "ComfyUI", "Adobe Firefly", "LTX", "Minimax H3", "WAN Animate", "Flux", "Qwen", "Seedance", "SeeDream"],
+  tools: ["Claude", "ComfyUI", "Seedance", "SeeDream", "LTX", "Minimax H3", "WAN 2.2", "Flux", "Qwen", "Adobe Firefly"],
   approach: [
     { title: "Workflow, not hype", text: "A proprietary, automated production pipeline built from the ground up, so shots come back fast, consistent and art-directable." },
     { title: "Every shot logged", text: "A per-shot record of what's AI and what's human, so legal and the client always know what they're approving." },
