@@ -331,7 +331,7 @@
     $("playReel").setAttribute("aria-label", "Play " + (S.heroTitle || "film"));
   }
   $("playReel").addEventListener("click", function (e) {
-    if (heroB) openLightbox({ title: S.heroTitle || "", client: S.person || S.name, bunny: S.heroBunny, blurb: "", _ai: !!S.heroAI, tools: [] }, e.currentTarget);
+    if (heroB) openLightbox({ title: S.heroTitle || "", client: S.person || S.name, bunny: S.heroBunny, blurb: S.heroBlurb || "", _ai: !!S.heroAI, tools: [] }, e.currentTarget);
     else openLightbox({ title: S.reelTitle || "Demo Reel", client: S.person || S.name, vimeo: S.reelVimeo, blurb: (S.roles || []).join(" · ") }, e.currentTarget);
   });
 })();
