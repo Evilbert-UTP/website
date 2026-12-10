@@ -48,10 +48,27 @@
   $("cycleText").textContent = words.join(", ");
   function setWord(w) {
     cyc.style.fontSize = "";
-    cyc.textContent = w;
+    cyc.style.whiteSpace = "";
+    /* measure at the final (widest) letter width, with no transition running, so the layout
+       doesn't change part-way through the animation */
+    cyc.style.transition = "none";
+    cyc.style.fontVariationSettings = '"wdth" 125';
+    var parts = String(w).split(" ");
+    cyc.innerHTML = parts.map(function (p) { return "<span>" + esc(p) + "</span>"; }).join(" ");
+    /* lock the line breaks where they fall at full width: otherwise a phrase like "Motion graphics"
+       starts narrow on one line and jumps onto two lines as the letters widen */
+    var spans = cyc.children, lines = [[]], top = spans.length ? spans[0].offsetTop : 0;
+    for (var k = 0; k < spans.length; k++) {
+      if (spans[k].offsetTop > top + 2) { lines.push([]); top = spans[k].offsetTop; }
+      lines[lines.length - 1].push(esc(parts[k]));
+    }
+    cyc.innerHTML = lines.map(function (l) { return l.join(" "); }).join("<br>");
+    cyc.style.whiteSpace = "nowrap";
     /* shrink a single long word that would otherwise run off the edge (e.g. on phones) */
     var avail = cyc.parentNode.clientWidth;
     if (cyc.scrollWidth > avail) cyc.style.fontSize = (avail / cyc.scrollWidth) + "em";
+    cyc.style.fontVariationSettings = "";
+    cyc.style.transition = "";
   }
   if (words.length) setWord(words[0]);
   window.addEventListener("resize", function () { if (words.length) setWord(words[wi]); });
