@@ -36,7 +36,7 @@ window.SITE = {
   bunnyCdn: "vz-151c3d5c-1a7.b-cdn.net",
   // Hero film: plays muted in the background at the top of the page, and the hero "Play" button opens it.
   // bunny = the two parts after /play/ in the Bunny link. Leave heroBunny "" to go back to the demo reel.
-  heroBunny: "774281/0e368958-3e24-4a2d-98c1-d9f0e54804a5",
+  heroBunny: "774281/c60cb10a-b10f-4348-a340-5ff70f8862fc",
   heroTitle: "The Insider",
   heroBlurb: "It's no longer a secret. Spread the word.",
   heroAI: true,                      // true = shows the AI-generated label in the player
